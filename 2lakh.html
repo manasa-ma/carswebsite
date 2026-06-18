@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cars website</title>
+         <meta name="viewport" content="width=device-width" initial-scale="1">
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+        <style>
+            body{
+                overflow-x: hidden;
+            }
+        </style>
+    </head>
+    <body>
+           <nav class="navbar navbar-expand-md navbar-dark sticky-top  bg-dark">
+    <div class="container-fluid">
+
+        <a href="index.html" class="navbar-brand"><img src="https://static.vecteezy.com/system/resources/thumbnails/020/389/546/small/ms-sm-m-s-letters-abstract-logo-monogram-vector.jpg" class="img-fluid border rounded-5" width="80px" height="50px"></a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mynav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mynav">
+            <ul class="navbar-nav ms-auto fs-5">
+
+                <li class="nav-item text-white">
+                    <a class="nav-link text-white" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="buycar.html">Buy car</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="sellcar.html">Sell car</a>
+                </li>
+
+                <!-- Buy Car Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link text-white dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+                        Budget
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2lakh.html">Less than 2Lakh</a></li>
+                        <li><a class="dropdown-item" href="2-3.html">2,00,000 - 4,00,000</a></li>
+                        <li><a class="dropdown-item" href="4-6.html">4,00,000 - 6,00,000</a></li>
+                        <li><a class="dropdown-item" href="buycar.html">Above 6 lakh</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="contact.html">Contact</a>
+                </li>
+
+                <!-- Login Dropdown -->
+                <li class="nav-item dropdown">
+                    <button class=" btn bg-warning nav-link text-white dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+                        Login
+                    </button>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="sellerlogin.html">Signup</a></li>
+                        <li><a class="dropdown-item" href="buyerlogin.html">Login</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<div class="container mt-5">
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card shadow">
+
+                <img src="https://mda.spinny.com/sp-file-system/public/2026-06-17/83cc8ad4552b40bb8d9e81fd6b528848/raw/file.JPG?q=85"         style="height:220px; object-fit:cover;"
+                     alt="Nissan Magnite">
+
+                <div class="card-header text-center">
+                    <h3>2015 Maruti Suzuki Alto 800 Lxi</h3>
+                </div>
+
+                <div class="card-body text-center">
+
+                    <button class="btn btn-primary"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#carOverview">
+                        Car Overview
+                    </button>
+
+                    <div class="collapse mt-3" id="carOverview">
+                        <table class="table table-bordered table-striped">
+                            <tbody>
+                                <tr>
+                                    <th>Make Year</th>
+                                    <td>Aug 2015</td>
+                                </tr>
+                                <tr>
+                                    <th>Registration Year</th>
+                                    <td>Sep 2015</td>
+                                </tr>
+                                <tr>
+                                    <th>Fuel Type</th>
+                                    <td>Petrol (BSVI)</td>
+                                </tr>
+                                <tr>
+                                    <th>Km Driven</th>
+                                    <td>45K km</td>
+                                </tr>
+                                <tr>
+                                    <th>Transmission</th>
+                                    <td>Automatic (DCT)</td>
+                                </tr>
+                                <tr>
+                                    <th>No. of Owner</th>
+                                    <td>1st Owner</td>
+                                </tr>
+                                <tr>
+                                    <th>Insurance Validity</th>
+                                    <td>Jun 2027</td>
+                                </tr>
+                                <tr>
+                                    <th>Insurance Type</th>
+                                    <td>Third Party</td>
+                                </tr>
+                                <tr>
+                                    <th>RTO</th>
+                                    <td>TG07</td>
+                                </tr>
+                                <tr>
+                                    <th>Car Location</th>
+                                    <td>Uppal, Hyderabad</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+                <div class="card-footer text-center">
+                    <h5 class="fw-bold">Price: ₹1.95Lakh</h5>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://mda.spinny.com/sp-file-system/public/2026-06-14/2fede93500a946348a077e9d16465187/raw/file.JPG?q=85"
+              style="height:220px; object-fit:cover;"
+             alt="Volkswagen Virtus">
+
+        <div class="card-header text-center">
+            <h3>2013 Maruti Suzuki Alto 800 Lxi</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#virtusDetails">
+                Car Overview
+            </button>
+            <div class="collapse mt-3" id="virtusDetails">
+    <table class="table table-bordered table-striped">
+        <tbody>
+            <tr>
+                <th>Make Year</th>
+                <td>Jan 2013</td>
+            </tr>
+            <tr>
+                <th>Registration Year</th>
+                <td>Feb 2013</td>
+            </tr>
+            <tr>
+                <th>Fuel Type</th>
+                <td>Petrol (BSVI)</td>
+            </tr>
+            <tr>
+                <th>Km Driven</th>
+                <td>18K km</td>
+            </tr>
+            <tr>
+                <th>Transmission</th>
+                <td>Automatic (DSG)</td>
+            </tr>
+            <tr>
+                <th>No. of Owner</th>
+                <td>1st Owner</td>
+            </tr>
+            <tr>
+                <th>Insurance Validity</th>
+                <td>Mar 2027</td>
+            </tr>
+            <tr>
+                <th>Insurance Type</th>
+                <td>Comprehensive</td>
+            </tr>
+            <tr>
+                <th>RTO</th>
+                <td>TG09</td>
+            </tr>
+            <tr>
+                <th>Car Location</th>
+                <td>Madhapur, Hyderabad</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">price:₹1.95 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+
+    <div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://mda.spinny.com/sp-file-system/public/2026-06-04/7e924f41f690424cbba595da2a1687f2/raw/file.JPG?q=85"
+             style="height:220px; object-fit:cover;"
+             alt="Maruti Suzuki Dzire">
+
+        <div class="card-header text-center">
+            <h3>2012 Maruti Suzuki Alto LXi BS-IV</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#dzireDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="dzireDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Dec 2012</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Jan 2012</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Petrol</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>45k km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Manual</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>2nd Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>Feb 2027</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG11</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Kukatpally, Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.80 Lakh</h5>
+        </div>
+
+    </div>
+</div>   
+    </div>
+
+<div class="row mt-5">
+
+<div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://mda.spinny.com/sp-file-system/public/2026-06-03/7076033d8a084bffa456328321986b48/raw/file.JPG?q=85"
+               style="height:220px; object-fit:cover;"
+             alt="Hyundai Creta">
+
+        <div class="card-header text-center">
+            <h3>2013 Maruti Suzuki Alto 800 Vxi</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#cretaDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="cretaDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Jan 2013</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Feb 2013</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Petrol</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>115k km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Automatic</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>1st Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>Mar 2026</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TS09</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Madhapur, Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.79 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+ 
+<div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://www.marutisuzukitruevalue.com/adobe/assets/urn:aaid:aem:d8ffa75f-b16f-402d-af8a-d68c175e9fe3/as/B26019255151.webp?quality=80&width=960&height=1191"   class="card-img-top img-fluid"
+             style="height:220px; object-fit:cover;"
+             alt="Mahindra Thar">
+
+        <div class="card-header text-center">
+            <h3>Omni STD</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#tharDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="tharDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Mar 2016</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Apr 2016</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Diesel</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>3,200 km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Manual</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>1st Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>2 months</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG07</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Gachibowli, Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.55 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://www.marutisuzukitruevalue.com/buy-car/alto-in-hyderabad-2012/media_15842b8cc142fda6abf7fc9a6271167c927a959b8.avif?width=2000&format=webply&optimize=medium"   style="height:220px; object-fit:cover;"
+             alt="Tata Sierra">
+
+        <div class="card-header text-center">
+            <h3>Alto Green Lxi</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#sierraDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="sierraDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>May 2012</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Jun 2012</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>CNG</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>82k km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Automatic</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>2nd Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>2 months</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG09</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Hitech City, Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.65 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://www.marutisuzukitruevalue.com/buy-car/alto-in-hyderabad-2011/media_14e10eacae770ce78bb8a1d72d1bf4346cfe6a15f.avif?width=1200&format=pjpg&optimize=medium"   style="height:220px; object-fit:cover;"
+             alt="Maruti Suzuki Jimny">
+
+        <div class="card-header text-center">
+            <h3>Alto LXI</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#jimnyDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="jimnyDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Feb 2011</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Mar 2011</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Petrol</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>95k km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Manual</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>1st Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>Mar 2027</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG10</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Kondapur, Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.55 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://www.marutisuzukitruevalue.com/adobe/assets/urn:aaid:aem:d326c595-7b93-4be7-bc20-b7f7c4830c7a/as/B26019255068.webp?quality=80&width=960&height=1191"     style="height:220px; object-fit:cover;"
+             alt="Toyota Innova Crysta">
+
+        <div class="card-header text-center">
+            <h3>Alto LXI</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#innovaDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="innovaDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Jan 2014</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Feb 2014</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Diesel</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>12,500 km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Manual</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>1st Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>Feb 2027</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG08</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Banjara Hills, Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.70 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://www.marutisuzukitruevalue.com/adobe/assets/urn:aaid:aem:2dd160bf-ef70-4faa-a36f-329b834fcf52/as/B26019051534.webp?quality=80&width=960&height=1191" class="card-img-top img-fluid"
+             style="height:220px; object-fit:cover;"
+             alt="Car">
+
+        <div class="card-header text-center">
+            <h3> Alto K10 VXI
+</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#fortunerDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="fortunerDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Feb 2011</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Mar 2011</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Diesel</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>1,40,000 km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Automatic</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>2nd Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>Mar 2027</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG11</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.25 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+    <div class="card shadow">
+
+        <img src=" https://www.marutisuzukitruevalue.com/adobe/assets/urn:aaid:aem:c6688b0a-59ae-45fe-9fbc-45b8cfed1edf/as/B26019049490.webp?quality=80&width=960&height=1191"  style="height:220px; object-fit:cover;"
+             alt="Mitsubishi Lancer">
+
+        <div class="card-header text-center">
+            <h3>Alto LXI</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#lancerDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="lancerDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Jan 2016</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Feb 2016</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Petrol</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>18,000 km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Manual</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>2nd Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>Apr 2027</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG09</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.40 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://www.marutisuzukitruevalue.com/adobe/assets/urn:aaid:aem:8cfeab05-1a70-4fe5-b701-49962abade68/as/B26019026403.webp?quality=80&width=960&height=1191"        style="height:220px; object-fit:cover;"
+             alt="Maruti Suzuki Swift">
+
+        <div class="card-header text-center">
+            <h3>Alto LXI
+</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#swiftDetails">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="swiftDetails">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Jan 2012</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Feb 2012</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Petrol</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>9,500 km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Manual</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>1st Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>1 Month Remaining</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Third Party</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG09</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.50 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+
+    <div class="col-md-4">
+    <div class="card shadow">
+
+        <img src="https://www.marutisuzukitruevalue.com/adobe/assets/urn:aaid:aem:c5761bc8-9c66-4f12-805d-c2f5da701c54/as/B25018901315.webp?quality=80&width=960&height=1191"  style="height:220px; object-fit:cover;"
+             alt="Hyundai i20">
+
+        <div class="card-header text-center">
+            <h3>Alto LXI</h3>
+        </div>
+
+        <div class="card-body text-center">
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#i20Details">
+                Car Overview
+            </button>
+
+            <div class="collapse mt-3" id="i20Details">
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr>
+                            <th>Make Year</th>
+                            <td>Feb 2011</td>
+                        </tr>
+                        <tr>
+                            <th>Registration Year</th>
+                            <td>Mar 2011</td>
+                        </tr>
+                        <tr>
+                            <th>Fuel Type</th>
+                            <td>Petrol</td>
+                        </tr>
+                        <tr>
+                            <th>Km Driven</th>
+                            <td>14,500 km</td>
+                        </tr>
+                        <tr>
+                            <th>Transmission</th>
+                            <td>Manual</td>
+                        </tr>
+                        <tr>
+                            <th>No. of Owner</th>
+                            <td>1st Owner</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Validity</th>
+                            <td>Dec 2026</td>
+                        </tr>
+                        <tr>
+                            <th>Insurance Type</th>
+                            <td>Comprehensive</td>
+                        </tr>
+                        <tr>
+                            <th>RTO</th>
+                            <td>TG09</td>
+                        </tr>
+                        <tr>
+                            <th>Car Location</th>
+                            <td>Hyderabad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <div class="card-footer text-center">
+            <h5 class="fw-bold">Price: ₹1.55 Lakh</h5>
+        </div>
+
+    </div>
+</div>
+
+
+</div>
+
+
+    </div>
+
+
+    </body>
+
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- About -->
+            <div class="col-md-4">
+                <h3 class="mb-3">SM Cars</h3>
+                <p class="text-light">
+                    Every mile tells a story—start yours with the perfect car.
+                    Reliable performance, exceptional value, and service you can trust.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4">
+                <h3 class="mb-3">Quick Links</h3>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Buy Car</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Sell Car</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Less than ₹2 Lakh</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">₹3 - ₹4 Lakh</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">₹4 - ₹5 Lakh</a></li>
+                    <li class="mb-2"><a href="#" class="text-white text-decoration-none">Above ₹6 Lakh</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4">
+                <h3 class="mb-3">Contact Us</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot me-2"></i>
+                    SM Car Showroom,<br>
+                    Hyderabad, Telangana, India
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone me-2"></i>
+                    +91 99999 99999
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope me-2"></i>
+                    smcarshowroom@gmail.com
+                </p>
+
+                <h5 class="mt-3">Follow Us</h5>
+
+                <div class="fs-4">
+                    <a href="#" class="text-white me-3">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#" class="text-white me-3">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="text-white me-3">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" class="text-white">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="border-light mt-4">
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2025 SM Cars. All Rights Reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+</html>
+   
